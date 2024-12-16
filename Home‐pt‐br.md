@@ -4,7 +4,7 @@ Esta wiki é dedicada a explicar o Blue Hearts, como ele funciona, os itens e as
 ![Logotipo do Blue Hearts](https://github.com/antth-Luca/ModBlueHearts/blob/v1.0-mc1.18.2/projeto/BlueHearts/src/main/resources/logo.png)
 
 ### Sumário
-* [O que são corações azuis?](https://github.com/antth-Luca/ModBlueHearts/wiki/Coracoes-Azuis---Sangue-Azul)
+* [O que são corações azuis?](https://github.com/antth-Luca/ModBlueHearts/wiki/Corações-Azuis-‐--Sangue-Azul)
 * [Como fazer a Poção de Sangue Azul?]()
 * [Como fazer o Antídoto Laranja?]()
 * [Como fazer a Seiva Vital?]()
