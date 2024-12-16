@@ -1,6 +1,5 @@
-# Home
-
 #### Welcome to the “Blue Hearts” Forge mod wiki for Minecraft
+This wiki is dedicated to explaining Blue Hearts, how it works, items and mechanics. Feel free to learn, play, have fun and suggest or make improvements!
 
 ### Summary
 * [What are blue hearts?]()
