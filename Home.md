@@ -2,14 +2,9 @@
 This wiki is dedicated to explaining Blue Hearts, how it works, items and mechanics. Feel free to learn, play, have fun and suggest or make improvements!
 
 ### Summary
-* [What are blue hearts?]()
-* [How to get blue hearts?]()
-* [Do blue hearts have limits?]()
-* [How to restore blue hearts?]()
-* [Blue hearts and armor]()
-* [Are blue hearts reversible?]()
+* [What are blue hearts?](https://github.com/antth-Luca/ModBlueHearts/wiki/Blue-Hearts-‐-Blue-Blood)
 * [How to make the Blue Blood Potion?]()
 * [How to make the Orange Antidote?]()
 * [How to make Vital Sap?]()
-* [In-game creative mode commands]()
+* [In-game Creative Mode commands]()
 * [How to set initial blue hearts?]()
