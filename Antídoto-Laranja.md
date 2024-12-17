@@ -1,0 +1,3 @@
+![Antídoto Laranja](https://github.com/antth-Luca/ModBlueHearts/blob/v1.0-mc1.18.2/img/orange_antidote_potion.png) ![Antídoto Laranja](https://github.com/antth-Luca/ModBlueHearts/blob/v1.0-mc1.18.2/img/orange_antidote_potion.png) ![Antídoto Laranja](https://github.com/antth-Luca/ModBlueHearts/blob/v1.0-mc1.18.2/img/orange_antidote_potion.png)
+
+Para fazer uma Antídoto Laranja, basta usar um Suporte de Poções para fermentar uma Poção de Dano com uma Carne Podre!
