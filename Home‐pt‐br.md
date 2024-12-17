@@ -6,7 +6,7 @@ Esta wiki é dedicada a explicar o Blue Hearts, como ele funciona, os itens e as
 ### Sumário
 * [O que são corações azuis?](https://github.com/antth-Luca/ModBlueHearts/wiki/Corações-Azuis-‐--Sangue-Azul)
 * [Como fazer a Poção de Sangue Azul?](https://github.com/antth-Luca/ModBlueHearts/wiki/Poção-de-Sangue-Azul)
-* [Como fazer o Antídoto Laranja?]()
+* [Como fazer o Antídoto Laranja?](https://github.com/antth-Luca/ModBlueHearts/wiki/Antídoto-Laranja)
 * [Como fazer a Seiva Vital?]()
 * [Comandos do Modo Criativo do jogo]()
 * [Como definir os corações azuis iniciais?]()
