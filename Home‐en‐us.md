@@ -5,7 +5,7 @@ This wiki is dedicated to explaining Blue Hearts, how it works, items and mechan
 
 ### Summary
 * [What are blue hearts?](https://github.com/antth-Luca/ModBlueHearts/wiki/Blue-Hearts-‐-Blue-Blood)
-* [How to make the Blue Blood Potion?]()
+* [How to make the Blue Blood Potion?](https://github.com/antth-Luca/ModBlueHearts/wiki/Blue-Blood-Potion)
 * [How to make the Orange Antidote?]()
 * [How to make Vital Sap?]()
 * [In-game Creative Mode commands]()
