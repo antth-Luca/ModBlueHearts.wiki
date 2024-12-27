@@ -8,5 +8,6 @@ Esta wiki é dedicada a explicar o Blue Hearts, como ele funciona, os itens e as
 * [Como fazer a Poção de Sangue Azul?](https://github.com/antth-Luca/ModBlueHearts/wiki/Poção-de-Sangue-Azul)
 * [Como fazer o Antídoto Laranja?](https://github.com/antth-Luca/ModBlueHearts/wiki/Antídoto-Laranja)
 * [Como fazer a Seiva Vital?](https://github.com/antth-Luca/ModBlueHearts/wiki/Seiva-Vital)
+* [Onde encontrar Fruto Vital/Arbusto Vital?](https://github.com/antth-Luca/ModBlueHearts/wiki/Onde-encontrar-Fruto-Vital‐Arbusto-Vital%3F)
 * [Comandos do Modo Criativo do jogo](https://github.com/antth-Luca/ModBlueHearts/wiki/Comandos-do-Modo-Criativo)
 * [Como definir os corações azuis iniciais?](https://github.com/antth-Luca/ModBlueHearts/wiki/Corações-azuis-iniciais)
