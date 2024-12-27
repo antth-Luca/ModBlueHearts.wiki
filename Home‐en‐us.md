@@ -11,3 +11,4 @@ This wiki is dedicated to explaining Blue Hearts, how it works, items and mechan
 * [Where to find Vital Fruit/Vital Bush?](https://github.com/antth-Luca/ModBlueHearts/wiki/Where-to-find-Vital-Fruit‐Vital-Bush%3F)
 * [In-game Creative Mode commands](https://github.com/antth-Luca/ModBlueHearts/wiki/Creative-Mode-commands)
 * [How to set initial blue hearts?](https://github.com/antth-Luca/ModBlueHearts/wiki/Initial-blue-hearts)
+* [Extra content with Curios](https://github.com/antth-Luca/ModBlueHearts/wiki/Extra-content)
